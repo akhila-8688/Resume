@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Developer Portfolio</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+    color:white;
+    min-height:100vh;
+    padding:20px;
+}
+
+/* Layout */
+.container{
+    display:grid;
+    grid-template-columns:300px 1fr;
+    gap:20px;
+}
+
+/* Glass Card */
+.card{
+    background: rgba(255,255,255,0.07);
+    backdrop-filter: blur(12px);
+    border-radius:18px;
+    padding:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.4);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+/* Sidebar */
+.sidebar{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+/* Profile */
+.profile{
+    text-align:center;
+}
+
+.profile img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    margin:15px 0;
+    border:3px solid #00c6ff;
+}
+
+.profile h2{
+    font-weight:600;
+}
+
+.profile p{
+    color:#00ffcc;
+    font-size:14px;
+}
+
+/* Contact & Education */
+.section-title{
+    margin-bottom:10px;
+    font-weight:600;
+    font-size:18px;
+    color:#00ffcc;
+}
+
+.sidebar p{
+    font-size:14px;
+    margin:6px 0;
+}
+
+/* Main */
+.main{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+/* Experience */
+.experience{
+    background: linear-gradient(135deg,#00c6ff,#0072ff);
+}
+
+.experience ul{
+    margin-top:10px;
+    padding-left:20px;
+}
+
+/* Projects */
+.project-card{
+    margin-top:15px;
+    padding:15px;
+    background:rgba(255,255,255,0.1);
+    border-radius:12px;
+}
+
+button{
+    padding:8px 15px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    margin-top:10px;
+    margin-right:8px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.live-btn{
+    background:#ff6b6b;
+    color:white;
+}
+
+.live-btn:hover{
+    background:#ff4757;
+}
+
+.github-btn{
+    background:#1e90ff;
+    color:white;
+}
+
+.github-btn:hover{
+    background:#3742fa;
+}
+
+/* Responsive */
+@media(max-width:900px){
+    .container{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+        <div class="card profile">
+            <p>Web Developer</p>
+            <img src="C:\Users\akhil\OneDrive\Pictures">
+            <h2>B.Akhila</h2>
+        </div>
+
+        <div class="card">
+            <div class="section-title">Contact</div>
+            <p>📞 +91 8688201497</p>
+            <p>📧 akhilabaithi1@gmail.com</p>
+            <p>🔗 LinkedIn</p>
+            <p>💻 GitHub</p>
+            <p>📍 India</p>
+        </div>
+
+        <div class="card">
+            <div class="section-title">Education</div>
+            <p><strong>B.Tech </strong></p>
+            <p>Samskruti college of engineering and technology an autonomous - 2026</p>
+        </div>
+
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+
+        <div class="card experience">
+            <h2>About me</h2>
+            <li>Hello, my name is B.Akhila, and building responsive web applications using technologies like HTML,CSS and JavaScript. I'm pursing a Bachelor's degree in Computer Science from Samskruti."</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2></h2>
+
+            
+
+            <div class="project-card">
+                <h1>Skills</h1>
+                <li>Microsoft Word and Excel</li>
+                  <li>Programming languages (C, Python, Java)</li>
+                   <li>Strong communication skills</li>
+                  <li>Critical thinking</li>
+            <li> Team collaboration</li>
+                <li >Task prioritization techniques</li>
+                 <li>Time management</li>
+</li>
+            </div>
+            <div class="card experience"></div>
+                <h1> Languages</h1>
+                <li>Python</li>
+                <li>C,C++</li>
+                <li>Java</li>
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+function openLive(){
+    alert("Live Project Link Here 🚀");
+}
+
+function openGithub(){
+    alert("GitHub Repository Link Here 💻");
+}
+</script>
+
+</body>
+</html>
